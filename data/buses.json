@@ -1,0 +1,149 @@
+[
+    {
+        "id": 1,
+        "bus_number": "BUS-01",
+        "capacity": 50,
+        "status": "active",
+        "assigned_students": 15
+    },
+    {
+        "id": 2,
+        "bus_number": "BUS-02",
+        "capacity": 45,
+        "status": "active",
+        "assigned_students": 3
+    },
+    {
+        "id": 3,
+        "bus_number": "BUS-03",
+        "capacity": 43,
+        "status": "active",
+        "assigned_students": 1
+    },
+    {
+        "id": 4,
+        "bus_number": "BUS-04",
+        "capacity": 47,
+        "status": "active",
+        "assigned_students": 2
+    },
+    {
+        "id": 5,
+        "bus_number": "BUS-05",
+        "capacity": 37,
+        "status": "active",
+        "assigned_students": 3
+    },
+    {
+        "id": 6,
+        "bus_number": "BUS-06",
+        "capacity": 35,
+        "status": "active",
+        "assigned_students": 2
+    },
+    {
+        "id": 7,
+        "bus_number": "BUS-07",
+        "capacity": 55,
+        "status": "active",
+        "assigned_students": 7
+    },
+    {
+        "id": 8,
+        "bus_number": "BUS-08",
+        "capacity": 55,
+        "status": "active",
+        "assigned_students": 8
+    },
+    {
+        "id": 9,
+        "bus_number": "BUS-09",
+        "capacity": 40,
+        "status": "active",
+        "assigned_students": 11
+    },
+    {
+        "id": 10,
+        "bus_number": "BUS-10",
+        "capacity": 42,
+        "status": "maintenance",
+        "assigned_students": 2
+    },
+    {
+        "id": 11,
+        "bus_number": "BUS-11",
+        "capacity": 35,
+        "status": "active",
+        "assigned_students": 2
+    },
+    {
+        "id": 12,
+        "bus_number": "BUS-12",
+        "capacity": 44,
+        "status": "maintenance",
+        "assigned_students": 2
+    },
+    {
+        "id": 13,
+        "bus_number": "BUS-13",
+        "capacity": 48,
+        "status": "active",
+        "assigned_students": 0
+    },
+    {
+        "id": 14,
+        "bus_number": "BUS-14",
+        "capacity": 52,
+        "status": "active",
+        "assigned_students": 0
+    },
+    {
+        "id": 15,
+        "bus_number": "BUS-15",
+        "capacity": 38,
+        "status": "active",
+        "assigned_students": 0
+    },
+    {
+        "id": 16,
+        "bus_number": "BUS-16",
+        "capacity": 46,
+        "status": "maintenance",
+        "assigned_students": 0
+    },
+    {
+        "id": 17,
+        "bus_number": "BUS-17",
+        "capacity": 50,
+        "status": "active",
+        "assigned_students": 0
+    },
+    {
+        "id": 18,
+        "bus_number": "BUS-18",
+        "capacity": 41,
+        "status": "active",
+        "assigned_students": 0
+    },
+    {
+        "id": 19,
+        "bus_number": "BUS-19",
+        "capacity": 53,
+        "status": "active",
+        "assigned_students": 0
+    },
+    {
+        "id": 20,
+        "bus_number": "BUS-20",
+        "capacity": 39,
+        "status": "active",
+        "assigned_students": 0
+    },
+    {
+        "id": 21,
+        "bus_number": "BUS-21",
+        "capacity": 40,
+        "status": "active",
+        "assigned_students": 0
+    }
+]

@@ -1,0 +1,199 @@
+/* Emergency Header */
+.emergency-header {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+    color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.emergency-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+/* Content Grid */
+.content-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+/* Emergency Form */
+.emergency-form {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Quick Contacts */
+.quick-contacts {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Emergency Types */
+.emergency-types {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.emergency-type {
+    position: relative;
+}
+
+.emergency-type input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+}
+
+.emergency-type label {
+    display: block;
+    padding: 1rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.emergency-type input[type="radio"]:checked + label {
+    border-color: #dc3545;
+    background: #fff5f5;
+}
+
+.emergency-type label:hover {
+    border-color: #dc3545;
+    background: #fff5f5;
+}
+
+.type-icon {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.type-label {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Contact Cards */
+.contact-card {
+    padding: 1.5rem;
+    border: 2px solid #f0f0f0;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.contact-title {
+    color: #0a3d62;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.contact-phone {
+    color: #dc3545;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+
+.contact-info {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.btn-call {
+    display: block;
+    background: #28a745;
+    color: white;
+    padding: 0.5rem;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 0.5rem;
+    transition: background 0.3s;
+}
+
+.btn-call:hover {
+    background: #218838;
+}
+
+/* Emergency Button */
+.btn-emergency {
+    background: #dc3545;
+    color: white;
+    padding: 1rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+.btn-emergency:hover {
+    background: #c82333;
+}
+
+/* Alert Warning */
+.alert-warning {
+    background: #fff3cd;
+    border-left: 4px solid #ffc107;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 2rem;
+    color: #856404;
+}
+
+/* My Reports */
+.my-reports {
+    margin-top: 3rem;
+}
+
+.report-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.status-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.status-pending {
+    background: #ffc107;
+    color: #856404;
+}
+
+.status-resolved {
+    background: #28a745;
+    color: white;
+}
+
+.status-in-progress {
+    background: #17a2b8;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+    .emergency-types {
+        grid-template-columns: 1fr;
+    }
+}

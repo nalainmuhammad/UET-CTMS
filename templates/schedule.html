@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Schedules - UET CTMS</title>
+    <link rel="icon" type="image" href="{{ url_for('static', filename='logoctms.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="{{ url_for('static', filename='logoctms.png') }}" alt="UET Logo" class="logo_img">
+            <span>UET CTMS - Student</span>
+        </div>
+        <ul class="menu">
+            <li><a href="{{ url_for('student_dashboard') }}">Dashboard</a></li>
+            <li><a href="{{ url_for('student_registration') }}">My Profile</a></li>
+            <li><a href="{{ url_for('schedules') }}">Schedules</a></li>
+            <li><a href="{{ url_for('feedback') }}">Feedback</a></li>
+            <li><a href="{{ url_for('view_attendance') }}">My Attendance</a></li>
+            <li><a href="{{ url_for('logout') }}">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Bus Schedules</h1>
+        </div>
+
+        {% if student and student.route_id %}
+        <div style="padding: 20px; background: #d4edda; color: #155724; border-radius: 8px; margin-bottom: 30px;">
+            <h3 style="margin-bottom: 10px;">Your Route Schedule</h3>
+            {% for schedule in schedules %}
+                {% if schedule.route_id == student.route_id %}
+                    {% for route in routes %}
+                        {% if route.id == schedule.route_id %}
+                            <p style="margin: 5px 0;"><strong>Route:</strong> {{ route.name }}</p>
+                            <p style="margin: 5px 0;"><strong>Departure:</strong> {{ schedule.departure_time }}</p>
+                            <p style="margin: 5px 0;"><strong>Arrival:</strong> {{ schedule.arrival_time }}</p>
+                            <p style="margin: 5px 0;"><strong>Days:</strong> {{ schedule.days }}</p>
+                        {% endif %}
+                    {% endfor %}
+                {% endif %}
+            {% endfor %}
+        </div>
+        {% endif %}
+
+        <h2 style="color: #0a3d62; margin-bottom: 20px;">All Bus Schedules</h2>
+
+        {% for schedule in schedules %}
+            <div style="background: white; padding: 20px; margin-bottom: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                {% for route in routes %}
+                    {% if route.id == schedule.route_id %}
+                        <h3 style="color: #0a3d62; margin-bottom: 10px;">{{ route.name }}</h3>
+                        <p style="color: #666; margin-bottom: 15px;">{{ route.description }}</p>
+                    {% endif %}
+                {% endfor %}
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
+                    <div style="padding: 15px; background: #f8f9fa; border-radius: 5px;">
+                        <strong style="color: #0a3d62;">Departure Time</strong>
+                        <p style="margin-top: 5px; font-size: 1.2rem; color: #00aaff;">{{ schedule.departure_time }}</p>
+                    </div>
+                    <div style="padding: 15px; background: #f8f9fa; border-radius: 5px;">
+                        <strong style="color: #0a3d62;">Arrival Time</strong>
+                        <p style="margin-top: 5px; font-size: 1.2rem; color: #00aaff;">{{ schedule.arrival_time }}</p>
+                    </div>
+                    <div style="padding: 15px; background: #f8f9fa; border-radius: 5px;">
+                        <strong style="color: #0a3d62;">Operating Days</strong>
+                        <p style="margin-top: 5px; font-size: 1.2rem; color: #00aaff;">{{ schedule.days }}</p>
+                    </div>
+                </div>
+            </div>
+        {% else %}
+            <div style="padding: 30px; text-align: center; background: white; border-radius: 10px;">
+                <p style="color: #666; font-size: 1.1rem;">No schedules available at the moment.</p>
+            </div>
+        {% endfor %}
+    </div>
+
+    <footer class="footer">
+        <p>© 2025 UET CTMS | All Rights Reserved.</p>
+        <p>Developed by <span style="color: #00e5ff;">Nalain Muhammad & Muhammad Saad Ur Rehman</span></p>
+    </footer>
+</body>
+</html>

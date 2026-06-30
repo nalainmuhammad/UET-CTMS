@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "user_id": 1,
+        "rating": 3,
+        "comments": "The seat quality is very bad. They must be changed.",
+        "date": "2025-12-27"
+    },
+    {
+        "id": 2,
+        "user_id": 52,
+        "rating": 2,
+        "comments": "Bus condition is very bad. They must be changed.",
+        "date": "2025-12-28"
+    },
+    {
+        "id": 3,
+        "user_id": 2,
+        "rating": 5,
+        "comments": "The bus quality is good. It is on time always.\r\n",
+        "date": "2025-12-29"
+    },
+    {
+        "id": 4,
+        "user_id": 3,
+        "rating": 4,
+        "comments": "The bus is always on time. But the only thing is that there is a hell of a crowd in the bus most of the students are standing in the bus. There are more students in the bus then the capacity of the bus.",
+        "date": "2025-12-29"
+    },
+    {
+        "id": 5,
+        "user_id": 4,
+        "rating": 5,
+        "comments": "The bus quality is good and it is always on time.",
+        "date": "2025-12-29"
+    },
+    {
+        "id": 6,
+        "user_id": 1,
+        "rating": 5,
+        "comments": "Good quality",
+        "date": "2026-01-22"
+    }
+]

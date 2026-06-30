@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Routes - UET CTMS</title>
+    <link rel="icon" type="image" href="{{ url_for('static', filename='logoctms.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="{{ url_for('static', filename='logoctms.png') }}" alt="UET Logo" class="logo_img">
+            <span>UET CTMS - Admin</span>
+        </div>
+        <ul class="menu">
+            <li><a href="{{ url_for('admin_dashboard') }}">Dashboard</a></li>
+            <li><a href="{{ url_for('view_students') }}">Students</a></li>
+            <li><a href="{{ url_for('manage_buses') }}">Buses</a></li>
+            <li><a href="{{ url_for('manage_drivers') }}">Drivers</a></li>
+            <li><a href="{{ url_for('manage_routes') }}">Routes</a></li>
+            <li><a href="{{ url_for('mark_attendance') }}">Attendance</a></li>
+            <li><a href="{{ url_for('analytics') }}">Analytics</a></li>
+            <li><a href="{{ url_for('logout') }}">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Manage Routes</h1>
+        </div>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div style="padding: 15px; margin-bottom: 20px; background: {% if category == 'success' %}#d4edda{% else %}#f8d7da{% endif %}; color: {% if category == 'success' %}#155724{% else %}#721c24{% endif %}; border-radius: 8px;">
+                        {{ message }}
+                    </div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <div class="add-form">
+            <h3>Add New Route</h3>
+            <form method="POST" action="{{ url_for('add_route') }}">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">Route Name</label>
+                        <input type="text" name="name" class="form-control" placeholder="e.g., Main Campus - Gulberg" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Description</label>
+                        <input type="text" name="description" class="form-control" placeholder="Route description" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Stops (comma separated)</label>
+                    <input type="text" name="stops" class="form-control" placeholder="e.g., Main Gate, Liberty, Kalma Chowk, Gulberg" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Add Route</button>
+            </form>
+        </div>
+
+        <div class="table-container">
+            <h3 style="margin-bottom: 20px; color: #0a3d62;">All Routes</h3>
+            {% for route in routes %}
+                <div style="background: white; padding: 20px; margin-bottom: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                        <div>
+                            <h4 style="color: #0a3d62; margin-bottom: 5px;">{{ route.name }}</h4>
+                            <p style="color: #666; margin-bottom: 10px;">{{ route.description }}</p>
+                        </div>
+                        <a href="{{ url_for('delete_route', route_id=route.id) }}" 
+                           class="btn-delete" 
+                           onclick="return confirm('Are you sure you want to delete this route?')">Delete</a>
+                    </div>
+                    <div style="padding: 10px; background: #f8f9fa; border-radius: 5px;">
+                        <strong style="color: #0a3d62;">Stops:</strong>
+                        <p style="margin-top: 5px; color: #333;">
+                            {% for stop in route.stops %}
+                                <span style="display: inline-block; padding: 5px 10px; background: white; margin: 3px; border-radius: 3px;">{{ stop }}</span>
+                            {% endfor %}
+                        </p>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2025 UET CTMS | All Rights Reserved.</p>
+        <p>Developed by <span style="color: #00e5ff;">Nalain Muhammad & Muhammad Saad Ur Rehman</span></p>
+    </footer>
+</body>
+</html>

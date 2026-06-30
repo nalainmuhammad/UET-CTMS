@@ -1,0 +1,266 @@
+/*GLOBAL RESET*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    overflow-x: hidden;
+}
+
+/*NAVBAR*/
+.navbar {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 26px;
+    font-weight: 700;
+    color: white;
+}
+
+.logo img {
+    height: 45px;
+    width: 45px;
+    object-fit: contain;
+    animation: fadeDown 0.8s ease-in-out;
+}
+
+.logo span {
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 1px;
+    animation: fadeDown 0.9s ease-in-out;
+}
+
+
+/* MENU */
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.menu li {
+    position: relative;
+}
+
+/* TOP-LEVEL LINKS */
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+.menu a:hover {
+    color: #f1c40f; /* Premium gold hover */
+}
+
+/* DROPDOWN BOX */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    background: white;
+    min-width: 160px;
+    border-radius: 6px;
+    padding: 10px 0;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    animation: dropdownAnim 0.3s ease;
+}
+/* DROPDOWN LINKS */
+.dropdown-content a {
+    color: #0a3d62;
+    padding: 10px 20px;
+    display: block;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.dropdown-content a:hover {
+    background: #f1f1f1;
+    color: #0a3d62;
+}
+
+/* SHOW DROPDOWN ON HOVER */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+/* ANIMATIONS */
+@keyframes dropdownAnim {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/*HERO SECTION*/
+.hero {
+    height: 100vh;
+    background: url("../css/uetbus.png") no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45); /* faded effect */
+    top: 0;
+    left: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-family: 'Montserrat',sans-serif;
+    font-size: 2.8rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-family: 'Montserrat',sans-serif;
+    font-size: 1.3rem;
+    opacity: 0.95;
+}
+
+.get-started-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 40px;
+    background-color: #00e5ff;
+    color: black;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+.get-started-btn:hover {
+    background-color: #00b8cc;
+    transform: scale(1.08);
+}
+
+/*FEATURES*/
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    padding: 60px 40px;
+    background: white;
+}
+
+.feature-card {
+    background: #e8f8ff;
+    border-left: 5px solid #00aaff;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+.feature-card h3 {
+    margin-bottom: 10px;
+    color: #0077cc;
+}
+
+.footer {
+    background: #0a0a0a;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.95rem;
+    margin-top: 40px;
+    border-top: 2px solid #00e5ff;
+    font-family: 'Inter', sans-serif;
+}
+.footer p {
+    margin: 5px 0;
+    opacity: 0.85;
+}
+
+/*ANIMATIONS*/
+
+.hero-content h1 {
+    animation: fadeInDown 1.5s ease forwards;
+}
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-content p {
+    animation: fadeInUp 2s ease forwards;
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.get-started-btn {
+    animation: pulseGlow 2s infinite alternate;
+}
+@keyframes pulseGlow {
+    from { box-shadow: 0 0 10px #00e5ff; }
+    to { box-shadow: 0 0 25px #00e5ff; }
+}
+
+.feature-card {
+    animation: slideInUp 5s ease forwards;
+    opacity: 0; /* start hidden */
+}
+@keyframes slideInUp {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.feature-card:nth-child(1) { animation-delay: 0.2s; }
+.feature-card:nth-child(2) { animation-delay: 0.4s; }
+.feature-card:nth-child(3) { animation-delay: 0.6s; }
+.feature-card:nth-child(4) { animation-delay: 0.8s; }
+
+
+.footer {
+    animation: fadeInUp 7s ease forwards;
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

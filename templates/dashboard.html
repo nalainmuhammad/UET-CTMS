@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - UET CTMS</title>
+    <link rel="icon" type="image" href="{{ url_for('static', filename='logoctms.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="{{ url_for('static', filename='logoctms.png') }}" alt="UET Logo" class="logo_img">
+            <span>UET CTMS - Admin</span>
+        </div>
+        <ul class="menu">
+            <li><a href="{{ url_for('admin_dashboard') }}">Dashboard</a></li>
+            <li><a href="{{ url_for('view_students') }}">Students</a></li>
+            <li><a href="{{ url_for('manage_buses') }}">Buses</a></li>
+            <li><a href="{{ url_for('manage_drivers') }}">Drivers</a></li>
+            <li><a href="{{ url_for('manage_routes') }}">Routes</a></li>
+            <li><a href="{{ url_for('mark_attendance') }}">Attendance</a></li>
+            <li><a href="{{ url_for('view_all_feedback') }}">Feedback</a></li>
+            <li><a href="{{ url_for('analytics') }}">Analytics</a></li>
+            <li><a href="{{ url_for('logout') }}">Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTENT -->
+    <div class="container">
+        <div class="dashboard-header">
+            <h1>Welcome, Admin! 👋</h1>
+            <p>Admin Dashboard</p>
+        </div>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div style="padding: 15px; margin-bottom: 20px; background: {% if category == 'success' %}#d4edda{% else %}#f8d7da{% endif %}; color: {% if category == 'success' %}#155724{% else %}#721c24{% endif %}; border-radius: 8px;">
+                        {{ message }}
+                    </div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <!-- Statistics -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value">{{ stats.total_students }}</div>
+                <div class="stat-label">Total Students</div>
+            </div>
+            
+            <div class="stat-card stat-card-2">
+                <div class="stat-value">{{ stats.total_buses }}</div>
+                <div class="stat-label">Total Buses</div>
+            </div>
+            
+            <div class="stat-card stat-card-3">
+                <div class="stat-value">{{ stats.total_drivers }}</div>
+                <div class="stat-label">Total Drivers</div>
+            </div>
+            
+            <div class="stat-card stat-card-4">
+                <div class="stat-value">{{ stats.total_routes }}</div>
+                <div class="stat-label">Total Routes</div>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <h2 style="color: #0a3d62; margin-bottom: 20px;">Quick Actions</h2>
+        <div class="action-grid">
+            <a href="{{ url_for('view_students') }}" class="action-btn">
+                <h3>👥 Manage Students</h3>
+                <p>View and manage student records</p>
+            </a>
+            
+            <a href="{{ url_for('manage_buses') }}" class="action-btn">
+                <h3>🚌 Manage Buses</h3>
+                <p>View and manage bus fleet</p>
+            </a>
+            
+            <a href="{{ url_for('manage_drivers') }}" class="action-btn">
+                <h3>👨‍✈️ Manage Drivers</h3>
+                <p>View and manage drivers</p>
+            </a>
+            
+            <a href="{{ url_for('manage_routes') }}" class="action-btn">
+                <h3>🗺️ Manage Routes</h3>
+                <p>View and manage transport routes</p>
+            </a>
+            
+            <a href="{{ url_for('manage_schedules') }}" class="action-btn">
+                <h3>🕐 Manage Schedules</h3>
+                <p>Create and manage bus schedules</p>
+            </a>
+
+            <a href="{{ url_for('view_all_feedback') }}" class="action-btn">
+                <h3>💬 View Feedback</h3>
+                <p>Review student feedback</p>
+            </a>
+
+            <a href="{{ url_for('view_emergencies') }}" class="action-btn">
+                <h3>🚨 View Emergencies</h3>
+                <p>Monitor emergency reports</p>
+            </a>
+            
+            <a href="{{ url_for('mark_attendance') }}" class="action-btn">
+                <h3>✅ Mark Attendance</h3>
+                <p>Record daily attendance</p>
+            </a>
+            
+            <a href="{{ url_for('bus_assignment') }}" class="action-btn">
+                <h3>🎯 Assignments</h3>
+                <p>Assign students to buses</p>
+            </a>
+            
+            <a href="{{ url_for('analytics') }}" class="action-btn">
+                <h3>📊 Analytics</h3>
+                <p>View detailed reports</p>
+            </a>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 UET CTMS | All Rights Reserved.</p>
+        <p>Developed by <span style="color: #00e5ff;">Nalain Muhammad & Muhammad Saad Ur Rehman</span></p>
+    </footer>
+</body>
+</html>

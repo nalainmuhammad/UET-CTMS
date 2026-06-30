@@ -1,0 +1,572 @@
+[
+    {
+        "id": 1,
+        "user_id": 1,
+        "name": "Nalain",
+        "roll_no": "2025-DS-30",
+        "phone": "03367775569",
+        "address": "Askari 10, Lahore",
+        "route_id": 1,
+        "assigned_bus": 1
+    },
+    {
+        "id": 2,
+        "user_id": 2,
+        "name": "Saad Ur Rehman",
+        "roll_no": "2025-DS-03",
+        "phone": "03087842396",
+        "address": "Green Town Bazaar",
+        "route_id": 5,
+        "assigned_bus": 1
+    },
+    {
+        "id": 3,
+        "user_id": 3,
+        "name": "Ayesha Khan",
+        "roll_no": "2025-SE-05",
+        "phone": "03001234567",
+        "address": "DHA Phase 5, Lahore",
+        "route_id": 8,
+        "assigned_bus": 8
+    },
+    {
+        "id": 4,
+        "user_id": 4,
+        "name": "Ahmed Hassan",
+        "roll_no": "2025-BDA-07",
+        "phone": "03112345678",
+        "address": "Gulberg, Lahore",
+        "route_id": 9,
+        "assigned_bus": 7
+    },
+    {
+        "id": 5,
+        "user_id": 5,
+        "name": "Fatima Ali",
+        "roll_no": "2025-EE-09",
+        "phone": "03223456789",
+        "address": "Johar Town, Lahore",
+        "route_id": 10,
+        "assigned_bus": 8
+    },
+    {
+        "id": 6,
+        "user_id": 6,
+        "name": "Bilal Ahmed",
+        "roll_no": "2025-ME-11",
+        "phone": "03334567890",
+        "address": "Township, Lahore",
+        "route_id": 7,
+        "assigned_bus": 1
+    },
+    {
+        "id": 7,
+        "user_id": 7,
+        "name": "Zainab Malik",
+        "roll_no": "2025-DS-13",
+        "phone": "03005678901",
+        "address": "Model Town, Lahore",
+        "route_id": 4,
+        "assigned_bus": 8
+    },
+    {
+        "id": 8,
+        "user_id": 8,
+        "name": "Usman Tariq",
+        "roll_no": "2025-DS-15",
+        "phone": "03116789012",
+        "address": "Wapda Town, Lahore",
+        "route_id": 11,
+        "assigned_bus": 2
+    },
+    {
+        "id": 9,
+        "user_id": 9,
+        "name": "Maryam Shahid",
+        "roll_no": "2025-EE-17",
+        "phone": "03227890123",
+        "address": "Defence Mor, Lahore",
+        "route_id": 2,
+        "assigned_bus": 4
+    },
+    {
+        "id": 10,
+        "user_id": 10,
+        "name": "Hassan Raza",
+        "roll_no": "2025-IBM-19",
+        "phone": "03338901234",
+        "address": "R.A. Bazar, Lahore",
+        "route_id": 3,
+        "assigned_bus": 4
+    },
+    {
+        "id": 11,
+        "user_id": 11,
+        "name": "Sana Iqbal",
+        "roll_no": "2025-EME-21",
+        "phone": "03009012345",
+        "address": "Allama Iqbal Town, Lahore",
+        "route_id": 12,
+        "assigned_bus": 7
+    },
+    {
+        "id": 12,
+        "user_id": 12,
+        "name": "Ali Zain",
+        "roll_no": "2025-SE-23",
+        "phone": "03110123456",
+        "address": "Nishtar Colony, Lahore",
+        "route_id": 6,
+        "assigned_bus": 12
+    },
+    {
+        "id": 13,
+        "user_id": 13,
+        "name": "Hira Jamil",
+        "roll_no": "2025-CE-25",
+        "phone": "03221234567",
+        "address": "Bahria Town, Lahore",
+        "route_id": 17,
+        "assigned_bus": 8
+    },
+    {
+        "id": 14,
+        "user_id": 14,
+        "name": "Kamran Khan",
+        "roll_no": "2025-CS-27",
+        "phone": "03332345678",
+        "address": "Valencia Town, Lahore",
+        "route_id": 18,
+        "assigned_bus": 9
+    },
+    {
+        "id": 15,
+        "user_id": 15,
+        "name": "Aiza Noor",
+        "roll_no": "2025-CS-29",
+        "phone": "03003456789",
+        "address": "Sabzazar, Lahore",
+        "route_id": 19,
+        "assigned_bus": 7
+    },
+    {
+        "id": 16,
+        "user_id": 16,
+        "name": "Faisal Mahmood",
+        "roll_no": "2025-PE-31",
+        "phone": "03114567890",
+        "address": "Shahdara, Lahore",
+        "route_id": 14,
+        "assigned_bus": 8
+    },
+    {
+        "id": 17,
+        "user_id": 17,
+        "name": "Anum Fatima",
+        "roll_no": "2025-PE-33",
+        "phone": "03225678901",
+        "address": "Samanabad, Lahore",
+        "route_id": 15,
+        "assigned_bus": 9
+    },
+    {
+        "id": 18,
+        "user_id": 18,
+        "name": "Hamza Asif",
+        "roll_no": "2025-SE-35",
+        "phone": "03336789012",
+        "address": "Raiwind Road, Lahore",
+        "route_id": 13,
+        "assigned_bus": 5
+    },
+    {
+        "id": 19,
+        "user_id": 19,
+        "name": "Mehwish Ali",
+        "roll_no": "2025-DS-37",
+        "phone": "03007890123",
+        "address": "Gulshan-e-Ravi, Lahore",
+        "route_id": 16,
+        "assigned_bus": 6
+    },
+    {
+        "id": 20,
+        "user_id": 20,
+        "name": "Rizwan Ahmed",
+        "roll_no": "2025-SE-39",
+        "phone": "03118901234",
+        "address": "Fazaia Housing, Lahore",
+        "route_id": 20,
+        "assigned_bus": 5
+    },
+    {
+        "id": 21,
+        "user_id": 21,
+        "name": "Khadija Yousaf",
+        "roll_no": "2025-SE-41",
+        "phone": "03229012345",
+        "address": "Ring Road, Lahore",
+        "route_id": 1,
+        "assigned_bus": 8
+    },
+    {
+        "id": 22,
+        "user_id": 22,
+        "name": "Imran Shah",
+        "roll_no": "2025-EE-43",
+        "phone": "03330123456",
+        "address": "DHA Phase 5, Lahore",
+        "route_id": 8,
+        "assigned_bus": 6
+    },
+    {
+        "id": 23,
+        "user_id": 23,
+        "name": "Rabia Aziz",
+        "roll_no": "2025-CS-45",
+        "phone": "03001234560",
+        "address": "Township, Lahore",
+        "route_id": 7,
+        "assigned_bus": 9
+    },
+    {
+        "id": 24,
+        "user_id": 24,
+        "name": "Naveed Iqbal",
+        "roll_no": "2025-DS-47",
+        "phone": "03112345670",
+        "address": "Johar Town, Lahore",
+        "route_id": 10,
+        "assigned_bus": 2
+    },
+    {
+        "id": 25,
+        "user_id": 25,
+        "name": "Zara Khan",
+        "roll_no": "2025-DS-49",
+        "phone": "03223456780",
+        "address": "Gulberg, Lahore",
+        "route_id": 9,
+        "assigned_bus": 2
+    },
+    {
+        "id": 26,
+        "user_id": 26,
+        "name": "Talha Mehmood",
+        "roll_no": "2025-IBM-51",
+        "phone": "03334567891",
+        "address": "Model Town, Lahore",
+        "route_id": 4,
+        "assigned_bus": 9
+    },
+    {
+        "id": 27,
+        "user_id": 27,
+        "name": "Hina Rashid",
+        "roll_no": "2025-BDA-53",
+        "phone": "03005678902",
+        "address": "Wapda Town, Lahore",
+        "route_id": 11,
+        "assigned_bus": 10
+    },
+    {
+        "id": 28,
+        "user_id": 28,
+        "name": "Malik Shahzeb",
+        "roll_no": "2025-ME-55",
+        "phone": "03116789023",
+        "address": "Defence Mor, Lahore",
+        "route_id": 2,
+        "assigned_bus": 7
+    },
+    {
+        "id": 29,
+        "user_id": 29,
+        "name": "Mahenur Murtaza",
+        "roll_no": "2025-DS-57",
+        "phone": "03227890134",
+        "address": "R.A. Bazar, Lahore",
+        "route_id": 3,
+        "assigned_bus": 7
+    },
+    {
+        "id": 30,
+        "user_id": 30,
+        "name": "Waqas Ali",
+        "roll_no": "2025-CS-59",
+        "phone": "03338901245",
+        "address": "Allama Iqbal Town, Lahore",
+        "route_id": 12,
+        "assigned_bus": 9
+    },
+    {
+        "id": 31,
+        "user_id": 31,
+        "name": "Alisha Tariq",
+        "roll_no": "2025-CS-61",
+        "phone": "03009012356",
+        "address": "Nishtar Colony, Lahore",
+        "route_id": 6,
+        "assigned_bus": 8
+    },
+    {
+        "id": 32,
+        "user_id": 32,
+        "name": "Junaid Hassan",
+        "roll_no": "2025-SE-63",
+        "phone": "03110123467",
+        "address": "Bahria Town, Lahore",
+        "route_id": 17,
+        "assigned_bus": 12
+    },
+    {
+        "id": 33,
+        "user_id": 33,
+        "name": "Nimra Saleem",
+        "roll_no": "2025-DS-65",
+        "phone": "03221234578",
+        "address": "Valencia Town, Lahore",
+        "route_id": 18,
+        "assigned_bus": 9
+    },
+    {
+        "id": 34,
+        "user_id": 34,
+        "name": "Adnan Rauf",
+        "roll_no": "2025-CS-67",
+        "phone": "03332345689",
+        "address": "Sabzazar, Lahore",
+        "route_id": 19,
+        "assigned_bus": 3
+    },
+    {
+        "id": 35,
+        "user_id": 35,
+        "name": "Samina Bibi",
+        "roll_no": "2025-BDA-69",
+        "phone": "03003456790",
+        "address": "Shahdara, Lahore",
+        "route_id": 14,
+        "assigned_bus": 9
+    },
+    {
+        "id": 36,
+        "user_id": 36,
+        "name": "Daniyal Khan",
+        "roll_no": "2025-EE-71",
+        "phone": "03114567801",
+        "address": "Samanabad, Lahore",
+        "route_id": 15,
+        "assigned_bus": 8
+    },
+    {
+        "id": 37,
+        "user_id": 37,
+        "name": "Sarah Jameel",
+        "roll_no": "2025-PE-73",
+        "phone": "03225678912",
+        "address": "Raiwind Road, Lahore",
+        "route_id": 13,
+        "assigned_bus": 9
+    },
+    {
+        "id": 38,
+        "user_id": 38,
+        "name": "Arslan Majeed",
+        "roll_no": "2025-CE-75",
+        "phone": "03336789023",
+        "address": "Gulshan-e-Ravi, Lahore",
+        "route_id": 16,
+        "assigned_bus": 7
+    },
+    {
+        "id": 39,
+        "user_id": 39,
+        "name": "Iqra Nasir",
+        "roll_no": "2025-IE-77",
+        "phone": "03007890134",
+        "address": "Fazaia Housing, Lahore",
+        "route_id": 20,
+        "assigned_bus": 10
+    },
+    {
+        "id": 40,
+        "user_id": 40,
+        "name": "Owais Qureshi",
+        "roll_no": "2025-DS-79",
+        "phone": "03118901245",
+        "address": "Ring Road, Lahore",
+        "route_id": 1,
+        "assigned_bus": 7
+    },
+    {
+        "id": 41,
+        "user_id": 41,
+        "name": "Bushra Aslam",
+        "roll_no": "2025-CS-81",
+        "phone": "03229012356",
+        "address": "DHA Phase 5, Lahore",
+        "route_id": 8,
+        "assigned_bus": 1
+    },
+    {
+        "id": 42,
+        "user_id": 42,
+        "name": "Shehryar Amin",
+        "roll_no": "2025-IBM-83",
+        "phone": "03330123467",
+        "address": "Township, Lahore",
+        "route_id": 7,
+        "assigned_bus": 11
+    },
+    {
+        "id": 43,
+        "user_id": 43,
+        "name": "Amna Shahzad",
+        "roll_no": "2025-PE-85",
+        "phone": "03001234578",
+        "address": "Johar Town, Lahore",
+        "route_id": 10,
+        "assigned_bus": 9
+    },
+    {
+        "id": 44,
+        "user_id": 44,
+        "name": "Rehan Arshad",
+        "roll_no": "2025-SE-87",
+        "phone": "03112345689",
+        "address": "Gulberg, Lahore",
+        "route_id": 9,
+        "assigned_bus": 5
+    },
+    {
+        "id": 45,
+        "user_id": 45,
+        "name": "Laiba Akhtar",
+        "roll_no": "2025-CE-89",
+        "phone": "03223456790",
+        "address": "Model Town, Lahore",
+        "route_id": 4,
+        "assigned_bus": 9
+    },
+    {
+        "id": 46,
+        "user_id": 46,
+        "name": "Zohaib Hussain",
+        "roll_no": "2025-CE-91",
+        "phone": "03334567801",
+        "address": "Wapda Town, Lahore",
+        "route_id": 11,
+        "assigned_bus": 11
+    },
+    {
+        "id": 47,
+        "user_id": 47,
+        "name": "Hafsa Noor",
+        "roll_no": "2025-BDA-93",
+        "phone": "03005678912",
+        "address": "Defence Mor, Lahore",
+        "route_id": 2,
+        "assigned_bus": 9
+    },
+    {
+        "id": 48,
+        "user_id": 48,
+        "name": "Ibrahim Wasim",
+        "roll_no": "2025-CS-95",
+        "phone": "03116789023",
+        "address": "R.A. Bazar, Lahore",
+        "route_id": 3,
+        "assigned_bus": 1
+    },
+    {
+        "id": 49,
+        "user_id": 49,
+        "name": "Maheen Faisal",
+        "roll_no": "2025-CS-97",
+        "phone": "03227890134",
+        "address": "Allama Iqbal Town, Lahore",
+        "route_id": 12,
+        "assigned_bus": 1
+    },
+    {
+        "id": 50,
+        "user_id": 50,
+        "name": "Muneeb Anwar",
+        "roll_no": "2025-DS-99",
+        "phone": "03338901245",
+        "address": "Nishtar Colony, Lahore",
+        "route_id": 6,
+        "assigned_bus": 1
+    },
+    {
+        "id": 51,
+        "user_id": 52,
+        "name": "Humaira Maryam",
+        "roll_no": "2025-AE-05",
+        "phone": "03268508432",
+        "address": "Shalimar Garden, Lahore",
+        "route_id": 14,
+        "assigned_bus": 1
+    },
+    {
+        "id": 52,
+        "user_id": null,
+        "name": "Zain Aslam",
+        "roll_no": "2025-DS-07",
+        "phone": "03367775522",
+        "address": "Shahdara Chowk, Lahore",
+        "route_id": 1,
+        "assigned_bus": 1
+    },
+    {
+        "id": 53,
+        "user_id": null,
+        "name": "Amaan Mohsin",
+        "roll_no": "2025-DS-33",
+        "phone": "03153713315",
+        "address": "Shalimar Garden, Lahore",
+        "route_id": 10,
+        "assigned_bus": 1
+    },
+    {
+        "id": 54,
+        "user_id": 53,
+        "name": "Mubeen Ashraf",
+        "roll_no": "2025-CE-02",
+        "phone": "03049772511",
+        "address": "Gulfishan Town, Lahore",
+        "route_id": 14,
+        "assigned_bus": 1
+    },
+    {
+        "id": 55,
+        "user_id": null,
+        "name": "Touseef Shahzad",
+        "roll_no": "2025-DS-39",
+        "phone": "03001234560",
+        "address": "Shahdara",
+        "route_id": 14,
+        "assigned_bus": 1
+    },
+    {
+        "id": 56,
+        "user_id": null,
+        "name": "Iman",
+        "roll_no": "2025-CS-14",
+        "phone": "786757658768",
+        "address": "Shahdara",
+        "route_id": 14,
+        "assigned_bus": 1
+    },
+    {
+        "id": 57,
+        "user_id": null,
+        "name": "Hashmi",
+        "roll_no": "2025-DS-32",
+        "phone": "034235345324",
+        "address": "Shahdara, Lahore",
+        "route_id": 14,
+        "assigned_bus": 1
+    }
+]

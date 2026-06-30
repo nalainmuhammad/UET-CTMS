@@ -1,0 +1,78 @@
+[
+    {
+        "id": 1,
+        "student_id": 1,
+        "emergency_type": "Accident",
+        "location": "Shahdara Chowk",
+        "description": "Our bus was in an accident with a car. Two girls are severely injured. Need urgent response.",
+        "phone": "03367775569",
+        "status": "in-progress",
+        "reported_at": "2025-12-27 23:35:34",
+        "updated_at": "2025-12-28 20:42:14"
+    },
+    {
+        "id": 2,
+        "student_id": 3,
+        "emergency_type": "Breakdown",
+        "location": "Askari 10",
+        "description": "The bus has faced a breakdown. The bus engine is heated up and smoke is being risen from the engine.",
+        "phone": "03001234567",
+        "status": "in-progress",
+        "reported_at": "2025-12-27 23:37:21",
+        "updated_at": "2025-12-27 23:37:52"
+    },
+    {
+        "id": 3,
+        "student_id": 51,
+        "emergency_type": "Medical",
+        "location": "Askari 9",
+        "description": "I am facing a heart attack. I need urgent help.",
+        "phone": "03268508432",
+        "status": "resolved",
+        "reported_at": "2025-12-28 00:30:38",
+        "updated_at": "2025-12-28 20:42:28"
+    },
+    {
+        "id": 4,
+        "student_id": 2,
+        "emergency_type": "Safety Issue",
+        "location": "Johar town",
+        "description": "A van is following us from the start and all the boys and girls are afraid. We need immediate help.",
+        "phone": "03087842396",
+        "status": "pending",
+        "reported_at": "2025-12-29 13:00:19"
+    },
+    {
+        "id": 5,
+        "student_id": 3,
+        "emergency_type": "Medical",
+        "location": "Askari 10",
+        "description": "I'm a facing shortness of breadth. I'm an asthmatic person and i need urgent medical assistance.",
+        "phone": "03001234567",
+        "status": "in-progress",
+        "reported_at": "2025-12-29 13:04:40",
+        "updated_at": "2026-01-22 13:33:32"
+    },
+    {
+        "id": 6,
+        "student_id": 4,
+        "emergency_type": "Breakdown",
+        "location": "Near Badshahi Mosque",
+        "description": "The bus is stopped for i don't know for what reason but we need immediate assistance because we would be late.",
+        "phone": "03112345678",
+        "status": "resolved",
+        "reported_at": "2025-12-29 13:07:54",
+        "updated_at": "2026-01-22 06:48:58"
+    },
+    {
+        "id": 7,
+        "student_id": 1,
+        "emergency_type": "Accident",
+        "location": "Shahdara Chowk",
+        "description": "reach fast",
+        "phone": "03367775569",
+        "status": "resolved",
+        "reported_at": "2026-01-22 13:35:36",
+        "updated_at": "2026-04-29 20:00:39"
+    }
+]

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - UET CTMS</title>
+    <link rel="icon" type="image" href="{{ url_for('static', filename='logoctms.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="{{ url_for('static', filename='logoctms.png') }}" alt="UET Logo" class="logo_img">
+            <span>UET CTMS - Student</span>
+        </div>
+        <ul class="menu">
+            <li><a href="{{ url_for('student_dashboard') }}">Dashboard</a></li>
+            <li><a href="{{ url_for('student_registration') }}">My Profile</a></li>
+            <li><a href="{{ url_for('schedules') }}">Schedules</a></li>
+            <li><a href="{{ url_for('feedback') }}">Feedback</a></li>
+            <li><a href="{{ url_for('view_attendance') }}">My Attendance</a></li>
+            <li><a href="{{ url_for('logout') }}">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="dashboard-header">
+            <h1>Welcome, {{ session.username }}! 👋</h1>
+            <p>Student Dashboard</p>
+        </div>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div style="padding: 15px; margin-bottom: 20px; background: {% if category == 'success' %}#d4edda{% else %}#f8d7da{% endif %}; color: {% if category == 'success' %}#155724{% else %}#721c24{% endif %}; border-radius: 8px;">
+                        {{ message }}
+                    </div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value">{{ student.name }}</div>
+                <div class="stat-label">Your Name</div>
+            </div>
+            
+            <div class="stat-card stat-card-2">
+                <div class="stat-value">{{ student.roll_no }}</div>
+                <div class="stat-label">Roll Number</div>
+            </div>
+            
+            <div class="stat-card stat-card-3">
+                <div class="stat-value">{{ route.name if route else 'N/A' }}</div>
+                <div class="stat-label">Your Route</div>
+            </div>
+            
+            <div class="stat-card stat-card-4">
+                <div class="stat-value">{{ bus.bus_number if bus else 'Not Assigned' }}</div>
+                <div class="stat-label">Assigned Bus</div>
+            </div>
+        </div>
+
+        <h2 style="color: #0a3d62; margin: 40px 0 20px 0;">Quick Actions</h2>
+        <div class="action-grid">
+            <a href="{{ url_for('student_registration') }}" class="action-btn">
+                <h3>👤 My Profile</h3>
+                <p>View and update your information</p>
+            </a>
+            
+            <a href="{{ url_for('schedules') }}" class="action-btn">
+                <h3>🕐 Bus Schedules</h3>
+                <p>Check bus timings</p>
+            </a>
+            
+            <a href="{{ url_for('feedback') }}" class="action-btn">
+                <h3>💬 Submit Feedback</h3>
+                <p>Share your experience</p>
+            </a>
+
+            <a href="{{ url_for('student_emergency') }}" class="action-btn">
+                <h3>🚨 Emergency</h3>
+                <p>Report emergency situations</p>
+            </a>
+            
+            <a href="{{ url_for('view_attendance') }}" class="action-btn">
+                <h3>✅ My Attendance</h3>
+                <p>View attendance records</p>
+            </a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2025 UET CTMS | All Rights Reserved.</p>
+        <p>Developed by <span style="color: #00e5ff;">Nalain Muhammad & Muhammad Saad Ur Rehman</span></p>
+    </footer>
+</body>
+</html>

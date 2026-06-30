@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency - UET CTMS</title>
+    <link rel="icon" type="image" href="{{ url_for('static', filename='logoctms.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/student_emergency.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="{{ url_for('static', filename='logoctms.png') }}" alt="UET Logo" class="logo_img">
+            <span>UET CTMS - Student</span>
+        </div>
+        <ul class="menu">
+            <li><a href="{{ url_for('student_dashboard') }}">Dashboard</a></li>
+            <li><a href="{{ url_for('student_registration') }}">My Profile</a></li>
+            <li><a href="{{ url_for('schedules') }}">Schedules</a></li>
+            <li><a href="{{ url_for('student_emergency') }}">Emergency</a></li>
+            <li><a href="{{ url_for('view_attendance') }}">My Attendance</a></li>
+            <li><a href="{{ url_for('logout') }}">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="emergency-header">
+            <div class="emergency-icon">🚨</div>
+            <h1>Emergency Alert</h1>
+            <p>Report emergencies and get immediate assistance</p>
+        </div>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div style="padding: 15px; margin-bottom: 20px; background: {% if category == 'success' %}#d4edda{% else %}#f8d7da{% endif %}; color: {% if category == 'success' %}#155724{% else %}#721c24{% endif %}; border-radius: 8px;">
+                        {{ message }}
+                    </div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <div class="alert-warning">
+            <strong>⚠️ Important:</strong> For life-threatening emergencies, please call Rescue 1122 immediately at <strong>1122</strong>
+        </div>
+
+        <div class="content-grid">
+            <div class="emergency-form">
+                <h2 style="color: #0a3d62; margin-bottom: 1.5rem;">Report Emergency</h2>
+                <form method="POST">
+                    <div class="form-group">
+                        <label class="form-label">Your Name</label>
+                        <input type="text" class="form-control" value="{{ student.name }}" readonly>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Roll Number</label>
+                        <input type="text" class="form-control" value="{{ student.roll_no }}" readonly>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Contact Number *</label>
+                        <input type="tel" name="phone" class="form-control" value="{{ student.phone }}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Emergency Type *</label>
+                        <div class="emergency-types">
+                            <div class="emergency-type">
+                                <input type="radio" name="emergency_type" id="accident" value="Accident" required>
+                                <label for="accident">
+                                    <div class="type-icon">🚑</div>
+                                    <div class="type-label">Accident</div>
+                                </label>
+                            </div>
+                            <div class="emergency-type">
+                                <input type="radio" name="emergency_type" id="breakdown" value="Breakdown" required>
+                                <label for="breakdown">
+                                    <div class="type-icon">🔧</div>
+                                    <div class="type-label">Breakdown</div>
+                                </label>
+                            </div>
+                            <div class="emergency-type">
+                                <input type="radio" name="emergency_type" id="medical" value="Medical" required>
+                                <label for="medical">
+                                    <div class="type-icon">⚕️</div>
+                                    <div class="type-label">Medical</div>
+                                </label>
+                            </div>
+                            <div class="emergency-type">
+                                <input type="radio" name="emergency_type" id="safety" value="Safety Issue" required>
+                                <label for="safety">
+                                    <div class="type-icon">🛡️</div>
+                                    <div class="type-label">Safety Issue</div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Current Location *</label>
+                        <input type="text" name="location" class="form-control" placeholder="Enter location or nearest landmark" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Emergency Description *</label>
+                        <textarea name="description" class="form-control" rows="5" placeholder="Describe the emergency situation in detail..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-emergency">🚨 Send Emergency Alert</button>
+                </form>
+            </div>
+
+            <div class="quick-contacts">
+                <h2 style="color: #0a3d62; margin-bottom: 1.5rem;">Emergency Contacts</h2>
+                
+                <div class="contact-card">
+                    <div class="contact-title">🚨 Emergency Rescue</div>
+                    <div class="contact-phone">1122</div>
+                    <div class="contact-info">24/7 Emergency Services</div>
+                    <a href="tel:1122" class="btn-call">📞 Call Now</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-title">🚌 Transport Manager</div>
+                    <div class="contact-phone">+92 300 1234567</div>
+                    <div class="contact-info">Mr. Hassan Ali</div>
+                    <a href="tel:+923001234567" class="btn-call">📞 Call Now</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-title">🏥 Campus Medical</div>
+                    <div class="contact-phone">+92 300 7654321</div>
+                    <div class="contact-info">Health Center</div>
+                    <a href="tel:+923007654321" class="btn-call">📞 Call Now</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-title">👮 Campus Security</div>
+                    <div class="contact-phone">+92 300 9876543</div>
+                    <div class="contact-info">24/7 Security</div>
+                    <a href="tel:+923009876543" class="btn-call">📞 Call Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="my-reports">
+            <h2 style="color: #0a3d62; margin-bottom: 1.5rem;">My Emergency Reports</h2>
+            {% for emergency in emergencies %}
+                <div class="report-card">
+                    <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 1rem;">
+                        <div>
+                            <h3 style="color: #0a3d62; margin-bottom: 0.5rem;">{{ emergency.emergency_type }}</h3>
+                            <p style="color: #666; margin: 0;">{{ emergency.reported_at }}</p>
+                        </div>
+                        <span class="status-badge status-{{ emergency.status }}">{{ emergency.status|title }}</span>
+                    </div>
+                    <p style="margin: 0.5rem 0;"><strong>Location:</strong> {{ emergency.location }}</p>
+                    <p style="margin: 0.5rem 0;"><strong>Description:</strong> {{ emergency.description }}</p>
+                </div>
+            {% else %}
+                <div style="text-align: center; padding: 2rem; background: white; border-radius: 8px;">
+                    <p style="color: #666;">No emergency reports yet.</p>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2025 UET CTMS | All Rights Reserved.</p>
+        <p>Developed by <span style="color: #00e5ff;">Nalain Muhammad & Muhammad Saad Ur Rehman</span></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - UET CTMS</title>
+    <link rel="icon" type="image" href="{{ url_for('static', filename='logoctms.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/about.css') }}">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+
+        nav {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .logo_img {
+            width: 40px;
+            height: 40px;
+            margin-right: 10px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="{{ url_for('static', filename='logoctms.png') }}" alt="UET Logo" class="logo_img">
+            <span>UET CTMS</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="{{ url_for('index') }}">Home</a></li>
+            <li><a href="{{ url_for('about') }}">About</a></li>
+            <li><a href="{{ url_for('contact') }}">Contact</a></li>
+            <li><a href="{{ url_for('faq') }}">FAQ</a></li>
+            <li><a href="{{ url_for('login') }}">Login</a></li>
+        </ul>
+    </nav>
+
+    <div class="about-hero">
+        <h1>About UET Campus Transport Management System</h1>
+        <p>Revolutionizing campus transportation through smart technology and efficient management</p>
+    </div>
+
+    <div class="about-content">
+        <div class="about-section">
+            <h2>Our Mission</h2>
+            <p>
+                The UET Campus Transport Management System (CTMS) is designed to provide a safe, reliable, and efficient transportation solution for students and staff. We aim to simplify bus operations, enhance rider experience, and ensure seamless connectivity across campus locations.
+            </p>
+        </div>
+
+        <div class="about-section">
+            <h2>What We Offer</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🚌</div>
+                    <h3>Smart Bus Management</h3>
+                    <p>Real-time tracking and management of bus fleet with efficient route planning and scheduling.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Student Portal</h3>
+                    <p>Easy access to schedules, routes, attendance records, and emergency reporting features.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Analytics Dashboard</h3>
+                    <p>Comprehensive analytics and reports for better decision-making and resource optimization.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚨</div>
+                    <h3>Emergency System</h3>
+                    <p>Quick emergency reporting and response system for student safety and security.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✅</div>
+                    <h3>Attendance Tracking</h3>
+                    <p>Automated attendance management for students using the transport facility.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>Feedback System</h3>
+                    <p>Continuous improvement through student feedback and ratings on transport services.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section">
+            <h2>Our Vision</h2>
+            <p>
+                To create a world-class campus transportation system that prioritizes student safety, comfort, and convenience. We envision a future where technology and efficient management combine to provide seamless mobility solutions for the entire campus community.
+            </p>
+        </div>
+
+        <div class="about-section">
+            <h2>Development Team</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="team-avatar">N</div>
+                    <h3>Nalain Muhammad</h3>
+                    <p>Lead Developer & System Architect</p>
+                    <p style="margin-top: 0.5rem; color: #00aaff;">Full Stack Development</p>
+                </div>
+                <div class="team-member">
+                    <div class="team-avatar">S</div>
+                    <h3>Muhammad Saad Ur Rehman</h3>
+                    <p>Co-Developer & UI/UX Designer</p>
+                    <p style="margin-top: 0.5rem; color: #00aaff;">Frontend & Design</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section">
+            <h2>Technology Stack</h2>
+            <p>
+                Built with modern technologies including Python Flask for backend, HTML/CSS/JavaScript for frontend, and JSON-based data management. The system follows best practices in web development, security, and user experience design.
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 UET CTMS | All Rights Reserved</p>
+        <p>Developed by <span style="color: #00e5ff;">Nalain Muhammad & Muhammad Saad Ur Rehman</span></p>
+    </footer>
+</body>
+</html>

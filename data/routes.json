@@ -1,0 +1,324 @@
+[
+    {
+        "id": 1,
+        "name": "Main Campus - Ring Road",
+        "description": "The bus starts from Ring Road at 6:55 and arrives at Main campus at 7:45. Then it departures from Main campus at 4:15 and reaches Ring Road at 5:10.",
+        "stops": [
+            "Ring Road",
+            "Askari 10",
+            "Bahar shah gol chakkar",
+            "Chongi 2 Gage",
+            "Joray Pul",
+            "Norani stop",
+            "Askari 9",
+            "Saddar gol chakkar",
+            "Dharam pura",
+            "Shahu Wari hospital",
+            "Ganda nala",
+            "Uet"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Main campus - Defence Mor",
+        "description": "The bus starts from Defence Mor at 6:40 and arrives at Main campus at 7:45. Then it departures from Main campus at 4:15 and reaches Ring Road at 5:20.",
+        "stops": [
+            "Defence Mor",
+            "Mian Bolay Wala",
+            "Adil Hospital",
+            "Bilal Store",
+            "Laalak Chowk",
+            "Police Choki",
+            "LESCO",
+            "Total Pump",
+            "Punjab Society",
+            "Defence Mor",
+            "Kent",
+            "Girja Chowk",
+            "Sadar Chowk",
+            "UET"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Main Campus - R. A. Bazar",
+        "description": "The bus starts from Ring Road at 6:45 and arrives at Main campus at 7:45. Then it departures from Main campus at 4:15 and reaches Ring Road at 5:15.",
+        "stops": [
+            "R. A. Bazar",
+            "Ali Park Mor",
+            "Naka CMH",
+            "R. A. Bazar",
+            "Workshop Stop",
+            "Walton road",
+            "School Stop",
+            "Koray Pind",
+            "Shami Road",
+            "Fortress Stadium",
+            "Zafar Ali Road",
+            "UET"
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Main Campus - General Hospital",
+        "description": "The bus starts from General Hospital at 6:50 and arrives at Main campus at 7:45. Then it departures from Main campus at 4:15 and reaches Ring Road at 5:15.",
+        "stops": [
+            "General Hospital",
+            "Chongi Amer Sidhu",
+            "Kot Lakhpat Station",
+            "Treet Blade Factory",
+            "Mochi Pura Link road",
+            "Model Town Perchi",
+            "R-Block Model Town",
+            "Link Mor Model Town",
+            "A-Block Markeet",
+            "Model Town Mor",
+            "UET"
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Main Campus - Nursery Stop",
+        "description": "The bus starts from Nursery Stop at 6:50 and arrives at Main campus at 7:45. Then it departures from Main campus at 4:15 and reaches Ring Road at 5:10.",
+        "stops": [
+            "Nursery Stop",
+            "Green Town Bazar",
+            "Choras Tanki",
+            "Nala Girja Stop",
+            "Nursery",
+            "Gool chakar",
+            "UET"
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Main Campus - Nishtar Colony",
+        "description": "The bus starts from Ring Road at 6:55 and arrives at Main campus at 7:40. Then it departures from Main campus at 4:15 and reaches Ring Road at 5:00.",
+        "stops": [
+            "Nishtar Colony",
+            "Waheed Colony",
+            "Venus society",
+            "Atteri",
+            "Bank Stop",
+            "Chungi",
+            "Ghazi road",
+            "Qainchi",
+            "Ghulab Devi",
+            "UET"
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Main Campus - Township",
+        "description": "The bus starts from Township at 6:35 and arrives at Main campus at 7:45. Then it departs from Main campus at 4:15 and reaches Township at 5:20.",
+        "stops": [
+            "Township",
+            "Thokar Niaz Baig",
+            "Canal Bank Road",
+            "Barki Road",
+            "Valencia Town",
+            "Faisal Town",
+            "Sabzazar",
+            "Shahdara",
+            "Shalimar Link Road",
+            "UET"
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Main Campus - DHA Phase 5",
+        "description": "The bus starts from DHA Phase 5 at 6:45 and arrives at Main campus at 7:45. Then it departs from Main campus at 4:15 and reaches DHA at 5:15.",
+        "stops": [
+            "DHA Phase 5",
+            "Y Block DHA",
+            "Barkat Market",
+            "Main Boulevard",
+            "Liberty Market",
+            "MM Alam Road",
+            "Jail Road",
+            "Canal Road",
+            "Garden Town",
+            "UET"
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Main Campus - Gulberg",
+        "description": "The bus starts from Gulberg Main at 6:50 and arrives at Main campus at 7:40. Then it departs from Main campus at 4:15 and reaches Gulberg at 5:05.",
+        "stops": [
+            "Gulberg Main",
+            "Kalma Chowk",
+            "Main Market Gulberg",
+            "Liberty Chowk",
+            "Doctor's Hospital",
+            "Firdous Market",
+            "Jail Road",
+            "UET"
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Main Campus - Johar Town",
+        "description": "The bus starts from Johar Town at 6:40 and arrives at Main campus at 7:45. Then it departs from Main campus at 4:15 and reaches Johar Town at 5:20.",
+        "stops": [
+            "Johar Town",
+            "Emporium Mall",
+            "Ali Raza Abad",
+            "Khayaban-e-Jinnah",
+            "Garden Town",
+            "Ferozepur Road",
+            "Anarkali",
+            "Mall Road",
+            "UET"
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Main Campus - Wapda Town",
+        "description": "The bus starts from Wapda Town at 6:35 and arrives at Main campus at 7:40. Then it departs from Main campus at 4:15 and reaches Wapda Town at 5:15.",
+        "stops": [
+            "Wapda Town",
+            "EME Society",
+            "Cavalry Ground",
+            "PIA Housing Society",
+            "Cantt",
+            "Mall Road",
+            "UET"
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Main Campus - Allama Iqbal Town",
+        "description": "The bus starts from Allama Iqbal Town at 6:40 and arrives at Main campus at 7:45. Then it departs from Main campus at 4:15 and reaches Allama Iqbal Town at 5:20.",
+        "stops": [
+            "Allama Iqbal Town",
+            "Iqbal Avenue",
+            "Karim Block",
+            "Nishter Park",
+            "Dharampura",
+            "Railway Station",
+            "Badami Bagh",
+            "UET"
+        ]
+    },
+    {
+        "id": 13,
+        "name": "Main Campus - Raiwind Road",
+        "description": "The bus starts from Raiwind Road at 6:30 and arrives at Main campus at 7:40. Then it departs from Main campus at 4:15 and reaches Raiwind Road at 5:25.",
+        "stops": [
+            "Raiwind Road",
+            "Sundar",
+            "Multan Road",
+            "Thokar",
+            "Kahna Nau",
+            "Harbanspura",
+            "Chowk Yateem Khana",
+            "Mozang Chungi",
+            "Lakshmi Chowk",
+            "UET"
+        ]
+    },
+    {
+        "id": 14,
+        "name": "Main Campus - Shahdara",
+        "description": "The bus starts from Shahdara at 6:45 and arrives at Main campus at 7:40. Then it departs from Main campus at 4:15 and reaches Shahdara at 5:10.",
+        "stops": [
+            "Shahdara",
+            "Baghbanpura",
+            "Shalimar Gardens",
+            "GT Road",
+            "Data Darbar",
+            "Circular Road",
+            "Bhati Gate",
+            "UET"
+        ]
+    },
+    {
+        "id": 15,
+        "name": "Main Campus - Samanabad",
+        "description": "The bus starts from Samanabad at 6:55 and arrives at Main campus at 7:45. Then it departs from Main campus at 4:15 and reaches Samanabad at 5:05.",
+        "stops": [
+            "Samanabad",
+            "Ichhra",
+            "Sheikh Hospital",
+            "Services Hospital",
+            "Jinnah Hospital",
+            "Queen Mary Road",
+            "UET"
+        ]
+    },
+    {
+        "id": 16,
+        "name": "Main Campus - Gulshan-e-Ravi",
+        "description": "The bus starts from Gulshan-e-Ravi at 6:35 and arrives at Main campus at 7:40. Then it departs from Main campus at 4:15 and reaches Gulshan-e-Ravi at 5:20.",
+        "stops": [
+            "Gulshan-e-Ravi",
+            "Shadbagh",
+            "Shalimar Link Road",
+            "Circular Road",
+            "Azam Cloth Market",
+            "Rang Mahal",
+            "UET"
+        ]
+    },
+    {
+        "id": 17,
+        "name": "Main Campus - Bahria Town",
+        "description": "The bus starts from Bahria Town at 6:25 and arrives at Main campus at 7:40. Then it departs from Main campus at 4:15 and reaches Bahria Town at 5:30.",
+        "stops": [
+            "Bahria Town",
+            "Sector A",
+            "Sector B",
+            "Grand Jamia Mosque",
+            "Ring Road",
+            "Askari 11",
+            "Cavalry Ground",
+            "Cantt",
+            "UET"
+        ]
+    },
+    {
+        "id": 18,
+        "name": "Main Campus - Valencia Town",
+        "description": "The bus starts from Valencia Town at 6:35 and arrives at Main campus at 7:45. Then it departs from Main campus at 4:15 and reaches Valencia Town at 5:20.",
+        "stops": [
+            "Valencia Town",
+            "Valencia Housing Society",
+            "Thokar Niaz Baig",
+            "Barki Road",
+            "Multan Road",
+            "Township",
+            "Kot Lakhpat",
+            "UET"
+        ]
+    },
+    {
+        "id": 19,
+        "name": "Main Campus - Sabzazar",
+        "description": "The bus starts from Sabzazar at 6:40 and arrives at Main campus at 7:40. Then it departs from Main campus at 4:15 and reaches Sabzazar at 5:15.",
+        "stops": [
+            "Sabzazar",
+            "Sabzazar Scheme",
+            "Main Boulevard",
+            "Wahdat Road",
+            "Shahdara",
+            "GT Road",
+            "Railway Station",
+            "UET"
+        ]
+    },
+    {
+        "id": 20,
+        "name": "Main Campus - Fazaia Housing",
+        "description": "The bus starts from Fazaia Housing at 6:50 and arrives at Main campus at 7:45. Then it departs from Main campus at 4:15 and reaches Fazaia at 5:10.",
+        "stops": [
+            "Fazaia Housing",
+            "Airport Road",
+            "Allama Iqbal Airport",
+            "Walton Road",
+            "Jinnah Hospital",
+            "Jail Road",
+            "UET"
+        ]
+    }
+]

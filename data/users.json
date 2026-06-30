@@ -1,0 +1,373 @@
+[
+    {
+        "id": 1,
+        "username": "nalainmuhammad",
+        "email": "nalainbhatti6@gmail.com",
+        "password": "nalain6",
+        "role": "student"
+    },
+    {
+        "id": 2,
+        "username": "saadi",
+        "email": "saadurrehman@gmail.com",
+        "password": "saad6",
+        "role": "student"
+    },
+    {
+        "id": 3,
+        "username": "ayeshakhan",
+        "email": "ayesha.khan@uet.edu.pk",
+        "password": "ayesha123",
+        "role": "student"
+    },
+    {
+        "id": 4,
+        "username": "ahmedhassan",
+        "email": "ahmed.hassan@uet.edu.pk",
+        "password": "ahmed123",
+        "role": "student"
+    },
+    {
+        "id": 5,
+        "username": "fatimaali",
+        "email": "fatima.ali@uet.edu.pk",
+        "password": "fatima123",
+        "role": "student"
+    },
+    {
+        "id": 6,
+        "username": "bilalahmed",
+        "email": "bilal.ahmed@uet.edu.pk",
+        "password": "bilal123",
+        "role": "student"
+    },
+    {
+        "id": 7,
+        "username": "zainabmalik",
+        "email": "zainab.malik@uet.edu.pk",
+        "password": "zainab123",
+        "role": "student"
+    },
+    {
+        "id": 8,
+        "username": "usmantariq",
+        "email": "usman.tariq@uet.edu.pk",
+        "password": "usman123",
+        "role": "student"
+    },
+    {
+        "id": 9,
+        "username": "maryamshahid",
+        "email": "maryam.shahid@uet.edu.pk",
+        "password": "maryam123",
+        "role": "student"
+    },
+    {
+        "id": 10,
+        "username": "hassanraza",
+        "email": "hassan.raza@uet.edu.pk",
+        "password": "hassan123",
+        "role": "student"
+    },
+    {
+        "id": 11,
+        "username": "sanaiqbal",
+        "email": "sana.iqbal@uet.edu.pk",
+        "password": "sana123",
+        "role": "student"
+    },
+    {
+        "id": 12,
+        "username": "alizain",
+        "email": "ali.zain@uet.edu.pk",
+        "password": "ali123",
+        "role": "student"
+    },
+    {
+        "id": 13,
+        "username": "hirajamil",
+        "email": "hira.jamil@uet.edu.pk",
+        "password": "hira123",
+        "role": "student"
+    },
+    {
+        "id": 14,
+        "username": "kamrankhan",
+        "email": "kamran.khan@uet.edu.pk",
+        "password": "kamran123",
+        "role": "student"
+    },
+    {
+        "id": 15,
+        "username": "aizanoor",
+        "email": "aiza.noor@uet.edu.pk",
+        "password": "aiza123",
+        "role": "student"
+    },
+    {
+        "id": 16,
+        "username": "faisalmahmood",
+        "email": "faisal.mahmood@uet.edu.pk",
+        "password": "faisal123",
+        "role": "student"
+    },
+    {
+        "id": 17,
+        "username": "anumfatima",
+        "email": "anum.fatima@uet.edu.pk",
+        "password": "anum123",
+        "role": "student"
+    },
+    {
+        "id": 18,
+        "username": "hamzaasif",
+        "email": "hamza.asif@uet.edu.pk",
+        "password": "hamza123",
+        "role": "student"
+    },
+    {
+        "id": 19,
+        "username": "mehwishali",
+        "email": "mehwish.ali@uet.edu.pk",
+        "password": "mehwish123",
+        "role": "student"
+    },
+    {
+        "id": 20,
+        "username": "rizwanahmed",
+        "email": "rizwan.ahmed@uet.edu.pk",
+        "password": "rizwan123",
+        "role": "student"
+    },
+    {
+        "id": 21,
+        "username": "khadijayousaf",
+        "email": "khadija.yousaf@uet.edu.pk",
+        "password": "khadija123",
+        "role": "student"
+    },
+    {
+        "id": 22,
+        "username": "imranshah",
+        "email": "imran.shah@uet.edu.pk",
+        "password": "imran123",
+        "role": "student"
+    },
+    {
+        "id": 23,
+        "username": "rabiaaziz",
+        "email": "rabia.aziz@uet.edu.pk",
+        "password": "rabia123",
+        "role": "student"
+    },
+    {
+        "id": 24,
+        "username": "naveediqbal",
+        "email": "naveed.iqbal@uet.edu.pk",
+        "password": "naveed123",
+        "role": "student"
+    },
+    {
+        "id": 25,
+        "username": "zarakhan",
+        "email": "zara.khan@uet.edu.pk",
+        "password": "zara123",
+        "role": "student"
+    },
+    {
+        "id": 26,
+        "username": "talhamehmood",
+        "email": "talha.mehmood@uet.edu.pk",
+        "password": "talha123",
+        "role": "student"
+    },
+    {
+        "id": 27,
+        "username": "hinarashid",
+        "email": "hina.rashid@uet.edu.pk",
+        "password": "hina123",
+        "role": "student"
+    },
+    {
+        "id": 28,
+        "username": "shahzebmalik",
+        "email": "shahzeb.malik@uet.edu.pk",
+        "password": "shahzeb123",
+        "role": "student"
+    },
+    {
+        "id": 29,
+        "username": "mahnoorahmed",
+        "email": "mahnoor.ahmed@uet.edu.pk",
+        "password": "mahnoor123",
+        "role": "student"
+    },
+    {
+        "id": 30,
+        "username": "waqasali",
+        "email": "waqas.ali@uet.edu.pk",
+        "password": "waqas123",
+        "role": "student"
+    },
+    {
+        "id": 31,
+        "username": "alishatariq",
+        "email": "alisha.tariq@uet.edu.pk",
+        "password": "alisha123",
+        "role": "student"
+    },
+    {
+        "id": 32,
+        "username": "junaidhassan",
+        "email": "junaid.hassan@uet.edu.pk",
+        "password": "junaid123",
+        "role": "student"
+    },
+    {
+        "id": 33,
+        "username": "nimrasaleem",
+        "email": "nimra.saleem@uet.edu.pk",
+        "password": "nimra123",
+        "role": "student"
+    },
+    {
+        "id": 34,
+        "username": "adnanrauf",
+        "email": "adnan.rauf@uet.edu.pk",
+        "password": "adnan123",
+        "role": "student"
+    },
+    {
+        "id": 35,
+        "username": "saminabibi",
+        "email": "samina.bibi@uet.edu.pk",
+        "password": "samina123",
+        "role": "student"
+    },
+    {
+        "id": 36,
+        "username": "daniyalkhan",
+        "email": "daniyal.khan@uet.edu.pk",
+        "password": "daniyal123",
+        "role": "student"
+    },
+    {
+        "id": 37,
+        "username": "sarahjameel",
+        "email": "sarah.jameel@uet.edu.pk",
+        "password": "sarah123",
+        "role": "student"
+    },
+    {
+        "id": 38,
+        "username": "arslanmajeed",
+        "email": "arslan.majeed@uet.edu.pk",
+        "password": "arslan123",
+        "role": "student"
+    },
+    {
+        "id": 39,
+        "username": "iqranasir",
+        "email": "iqra.nasir@uet.edu.pk",
+        "password": "iqra123",
+        "role": "student"
+    },
+    {
+        "id": 40,
+        "username": "owaisqureshi",
+        "email": "owais.qureshi@uet.edu.pk",
+        "password": "owais123",
+        "role": "student"
+    },
+    {
+        "id": 41,
+        "username": "bushraaslam",
+        "email": "bushra.aslam@uet.edu.pk",
+        "password": "bushra123",
+        "role": "student"
+    },
+    {
+        "id": 42,
+        "username": "shehryaramin",
+        "email": "shehryar.amin@uet.edu.pk",
+        "password": "shehryar123",
+        "role": "student"
+    },
+    {
+        "id": 43,
+        "username": "amnashahzad",
+        "email": "amna.shahzad@uet.edu.pk",
+        "password": "amna123",
+        "role": "student"
+    },
+    {
+        "id": 44,
+        "username": "rehanarshad",
+        "email": "rehan.arshad@uet.edu.pk",
+        "password": "rehan123",
+        "role": "student"
+    },
+    {
+        "id": 45,
+        "username": "laibaakhtar",
+        "email": "laiba.akhtar@uet.edu.pk",
+        "password": "laiba123",
+        "role": "student"
+    },
+    {
+        "id": 46,
+        "username": "zohaibhussain",
+        "email": "zohaib.hussain@uet.edu.pk",
+        "password": "zohaib123",
+        "role": "student"
+    },
+    {
+        "id": 47,
+        "username": "hafsanoor",
+        "email": "hafsa.noor@uet.edu.pk",
+        "password": "hafsa123",
+        "role": "student"
+    },
+    {
+        "id": 48,
+        "username": "ibrahimwasim",
+        "email": "ibrahim.wasim@uet.edu.pk",
+        "password": "ibrahim123",
+        "role": "student"
+    },
+    {
+        "id": 49,
+        "username": "maheenfaisal",
+        "email": "maheen.faisal@uet.edu.pk",
+        "password": "maheen123",
+        "role": "student"
+    },
+    {
+        "id": 50,
+        "username": "muneebanwar",
+        "email": "muneeb.anwar@uet.edu.pk",
+        "password": "muneeb123",
+        "role": "student"
+    },
+    {
+        "id": 51,
+        "username": "admin",
+        "email": "admin@uet.edu.pk",
+        "password": "admin123",
+        "role": "admin"
+    },
+    {
+        "id": 52,
+        "username": "humairamaryam",
+        "email": "humaira@uet.edu.pk",
+        "password": "humaira123",
+        "role": "student"
+    },
+    {
+        "id": 53,
+        "username": "mubi",
+        "email": "mubeen@uet.edu.pk",
+        "password": "mubeen123",
+        "role": "student"
+    }
+]

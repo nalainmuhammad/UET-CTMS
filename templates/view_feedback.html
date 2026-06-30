@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Feedback - UET CTMS</title>
+    <link rel="icon" type="image" href="{{ url_for('static', filename='logoctms.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/feedback.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="{{ url_for('static', filename='logoctms.png') }}" alt="UET Logo" class="logo_img">
+            <span>UET CTMS - Admin</span>
+        </div>
+        <ul class="menu">
+            <li><a href="{{ url_for('admin_dashboard') }}">Dashboard</a></li>
+            <li><a href="{{ url_for('view_students') }}">Students</a></li>
+            <li><a href="{{ url_for('manage_buses') }}">Buses</a></li>
+            <li><a href="{{ url_for('manage_drivers') }}">Drivers</a></li>
+            <li><a href="{{ url_for('manage_routes') }}">Routes</a></li>
+            <li><a href="{{ url_for('mark_attendance') }}">Attendance</a></li>
+            <li><a href="{{ url_for('view_all_feedback') }}">Feedback</a></li>
+            <li><a href="{{ url_for('analytics') }}">Analytics</a></li>
+            <li><a href="{{ url_for('logout') }}">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>💬 Student Feedback</h1>
+        </div>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div style="padding: 15px; margin-bottom: 20px; background: {% if category == 'success' %}#d4edda{% else %}#f8d7da{% endif %}; color: {% if category == 'success' %}#155724{% else %}#721c24{% endif %}; border-radius: 8px;">
+                        {{ message }}
+                    </div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <div class="feedback-stats">
+            <div class="stat-box excellent">
+                <div class="stat-number" style="color: #28a745;">
+                    {{ feedbacks|selectattr('rating', 'ge', 4)|list|length }}
+                </div>
+                <div class="stat-label">Excellent (4-5★)</div>
+            </div>
+            <div class="stat-box good">
+                <div class="stat-number" style="color: #17a2b8;">
+                    {{ feedbacks|selectattr('rating', 'eq', 3)|list|length }}
+                </div>
+                <div class="stat-label">Good (3★)</div>
+            </div>
+            <div class="stat-box average">
+                <div class="stat-number" style="color: #ffc107;">
+                    {{ feedbacks|selectattr('rating', 'eq', 2)|list|length }}
+                </div>
+                <div class="stat-label">Average (2★)</div>
+            </div>
+            <div class="stat-box poor">
+                <div class="stat-number" style="color: #dc3545;">
+                    {{ feedbacks|selectattr('rating', 'le', 1)|list|length }}
+                </div>
+                <div class="stat-label">Poor (1★)</div>
+            </div>
+        </div>
+
+        <div class="filter-section">
+            <div class="filter-links">
+                <a href="{{ url_for('view_all_feedback') }}" class="filter-link {% if not request.args.get('rating') %}active{% endif %}">All Feedback</a>
+                <a href="{{ url_for('view_all_feedback', rating='5') }}" class="filter-link {% if request.args.get('rating') == '5' %}active{% endif %}">5 Stars</a>
+                <a href="{{ url_for('view_all_feedback', rating='4') }}" class="filter-link {% if request.args.get('rating') == '4' %}active{% endif %}">4 Stars</a>
+                <a href="{{ url_for('view_all_feedback', rating='3') }}" class="filter-link {% if request.args.get('rating') == '3' %}active{% endif %}">3 Stars</a>
+                <a href="{{ url_for('view_all_feedback', rating='2') }}" class="filter-link {% if request.args.get('rating') == '2' %}active{% endif %}">2 Stars</a>
+                <a href="{{ url_for('view_all_feedback', rating='1') }}" class="filter-link {% if request.args.get('rating') == '1' %}active{% endif %}">1 Star</a>
+            </div>
+        </div>
+
+        {% set filter_rating = request.args.get('rating')|int if request.args.get('rating') else none %}
+        {% set filtered_feedbacks = feedbacks|selectattr('rating', 'eq', filter_rating)|list if filter_rating else feedbacks %}
+
+        {% for feedback in filtered_feedbacks|reverse %}
+            <div class="feedback-card">
+                <div class="feedback-header">
+                    <div class="student-info">
+                        <div class="student-avatar">
+                            {{ feedback.student_name[0]|upper if feedback.student_name else 'U' }}
+                        </div>
+                        <div class="student-details">
+                            <h3>{{ feedback.student_name or 'Anonymous' }}</h3>
+                            <p>Student ID: {{ feedback.user_id }}</p>
+                        </div>
+                    </div>
+                    <div class="rating-display">
+                        {% for i in range(1, 6) %}
+                            <span class="star {% if i > feedback.rating %}empty{% endif %}">★</span>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <div class="feedback-content">
+                    <p>{{ feedback.comments }}</p>
+                </div>
+
+                <div class="feedback-meta">
+                    <span class="feedback-date">
+                        Submitted on: {{ feedback.created_at or 'N/A' }}
+                    </span>
+                    <span class="rating-badge {% if feedback.rating >= 4 %}rating-excellent{% elif feedback.rating == 3 %}rating-good{% elif feedback.rating == 2 %}rating-average{% else %}rating-poor{% endif %}">
+                        {% if feedback.rating >= 4 %}
+                            Excellent
+                        {% elif feedback.rating == 3 %}
+                            Good
+                        {% elif feedback.rating == 2 %}
+                            Average
+                        {% else %}
+                            Needs Improvement
+                        {% endif %}
+                    </span>
+                </div>
+            </div>
+        {% else %}
+            <div class="empty-state">
+                <h3>No Feedback Yet</h3>
+                <p>
+                    {% if filter_rating %}
+                        No feedback with {{ filter_rating }} star{{ 's' if filter_rating != 1 else '' }} rating found.
+                    {% else %}
+                        No student feedback has been submitted yet.
+                    {% endif %}
+                </p>
+            </div>
+        {% endfor %}
+    </div>
+
+    <footer class="footer">
+        <p>© 2025 UET CTMS | All Rights Reserved.</p>
+        <p>Developed by <span style="color: #00e5ff;">Nalain Muhammad & Muhammad Saad Ur Rehman</span></p>
+    </footer>
+</body>
+</html>

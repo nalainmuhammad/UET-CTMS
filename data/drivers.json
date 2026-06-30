@@ -1,0 +1,142 @@
+[
+    {
+        "id": 1,
+        "name": "Khizar Abbas",
+        "license": "ME-40-370",
+        "phone": "03344262352",
+        "assigned_bus": null
+    },
+    {
+        "id": 2,
+        "name": "Ghulam Hussain",
+        "license": "LE-20-970",
+        "phone": "03362523543",
+        "assigned_bus": null
+    },
+    {
+        "id": 3,
+        "name": "Hayat Ahmad",
+        "license": "IO-09-100",
+        "phone": "03144272347",
+        "assigned_bus": null
+    },
+    {
+        "id": 4,
+        "name": "Usman Khan",
+        "license": "RJ-91-363",
+        "phone": "03267724220",
+        "assigned_bus": null
+    },
+    {
+        "id": 5,
+        "name": "Muhammad Asif",
+        "license": "LH-15-542",
+        "phone": "03018765432",
+        "assigned_bus": null
+    },
+    {
+        "id": 6,
+        "name": "Ahmed Ali",
+        "license": "RW-22-789",
+        "phone": "03125678901",
+        "assigned_bus": null
+    },
+    {
+        "id": 7,
+        "name": "Zubair Hassan",
+        "license": "MT-30-456",
+        "phone": "03334567890",
+        "assigned_bus": null
+    },
+    {
+        "id": 8,
+        "name": "Imran Shahid",
+        "license": "LH-88-234",
+        "phone": "03219876543",
+        "assigned_bus": null
+    },
+    {
+        "id": 9,
+        "name": "Tariq Mahmood",
+        "license": "KH-45-678",
+        "phone": "03008765432",
+        "assigned_bus": null
+    },
+    {
+        "id": 10,
+        "name": "Bilal Ahmed",
+        "license": "LH-12-890",
+        "phone": "03117654321",
+        "assigned_bus": null
+    },
+    {
+        "id": 11,
+        "name": "Rizwan Ali",
+        "license": "FD-55-123",
+        "phone": "03225678904",
+        "assigned_bus": null
+    },
+    {
+        "id": 12,
+        "name": "Sajid Hussain",
+        "license": "GJ-78-345",
+        "phone": "03338901234",
+        "assigned_bus": null
+    },
+    {
+        "id": 13,
+        "name": "Naveed Iqbal",
+        "license": "LH-99-567",
+        "phone": "03019876543",
+        "assigned_bus": null
+    },
+    {
+        "id": 14,
+        "name": "Waseem Akram",
+        "license": "SH-66-789",
+        "phone": "03124567890",
+        "assigned_bus": null
+    },
+    {
+        "id": 15,
+        "name": "Shahid Afridi",
+        "license": "LH-33-901",
+        "phone": "03335678901",
+        "assigned_bus": null
+    },
+    {
+        "id": 16,
+        "name": "Kamran Khan",
+        "license": "OK-77-234",
+        "phone": "03216789012",
+        "assigned_bus": null
+    },
+    {
+        "id": 17,
+        "name": "Faisal Mahmood",
+        "license": "LH-44-567",
+        "phone": "03007890123",
+        "assigned_bus": null
+    },
+    {
+        "id": 18,
+        "name": "Rashid Latif",
+        "license": "BH-88-890",
+        "phone": "03118901234",
+        "assigned_bus": null
+    },
+    {
+        "id": 19,
+        "name": "Shoaib Malik",
+        "license": "LH-22-123",
+        "phone": "03229012345",
+        "assigned_bus": null
+    },
+    {
+        "id": 20,
+        "name": "Yasir Shah",
+        "license": "LY-55-456",
+        "phone": "03330123456",
+        "assigned_bus": null
+    }
+]

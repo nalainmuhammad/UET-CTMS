@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance History - UET CTMS</title>
+    <link rel="icon" type="image" href="{{ url_for('static', filename='logoctms.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="{{ url_for('static', filename='logoctms.png') }}" alt="UET Logo" class="logo_img">
+            <span>UET CTMS - Admin</span>
+        </div>
+        <ul class="menu">
+            <li><a href="{{ url_for('admin_dashboard') }}">Dashboard</a></li>
+            <li><a href="{{ url_for('view_students') }}">Students</a></li>
+            <li><a href="{{ url_for('manage_buses') }}">Buses</a></li>
+            <li><a href="{{ url_for('manage_drivers') }}">Drivers</a></li>
+            <li><a href="{{ url_for('manage_routes') }}">Routes</a></li>
+            <li><a href="{{ url_for('mark_attendance') }}">Attendance</a></li>
+            <li><a href="{{ url_for('analytics') }}">Analytics</a></li>
+            <li><a href="{{ url_for('logout') }}">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Attendance History</h1>
+            <a href="{{ url_for('mark_attendance') }}" class="btn btn-primary">Mark Attendance</a>
+        </div>
+
+        <div class="add-form">
+            <h3>Filter Attendance</h3>
+            <form method="GET" action="{{ url_for('attendance_history') }}">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">Select Date</label>
+                        <input type="date" name="date" class="form-control" value="{{ date }}">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Type</label>
+                        <select name="type" class="form-control">
+                            <option value="student" {% if type == 'student' %}selected{% endif %}>Student</option>
+                            <option value="driver" {% if type == 'driver' %}selected{% endif %}>Driver</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary">Filter</button>
+            </form>
+        </div>
+
+        <div class="table-container">
+            <h3 style="margin-bottom: 15px; color: #0a3d62;">
+                Attendance for {{ date }} - {{ type|title }}
+            </h3>
+            
+            {% if records %}
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            {% if type == 'student' %}
+                                <th>Roll Number</th>
+                            {% else %}
+                                <th>License</th>
+                            {% endif %}
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for record in records %}
+                            <tr>
+                                <td>{{ record.student_id if type == 'student' else record.driver_id }}</td>
+                                <td>
+                                    {% if type == 'student' %}
+                                        {% for student in students %}
+                                            {% if student.id == record.student_id %}
+                                                {{ student.name }}
+                                            {% endif %}
+                                        {% endfor %}
+                                    {% else %}
+                                        {% for driver in drivers %}
+                                            {% if driver.id == record.driver_id %}
+                                                {{ driver.name }}
+                                            {% endif %}
+                                        {% endfor %}
+                                    {% endif %}
+                                </td>
+                                <td>
+                                    {% if type == 'student' %}
+                                        {% for student in students %}
+                                            {% if student.id == record.student_id %}
+                                                {{ student.roll_no }}
+                                            {% endif %}
+                                        {% endfor %}
+                                    {% else %}
+                                        {% for driver in drivers %}
+                                            {% if driver.id == record.driver_id %}
+                                                {{ driver.license }}
+                                            {% endif %}
+                                        {% endfor %}
+                                    {% endif %}
+                                </td>
+                                <td>
+                                    <span class="status-badge 
+                                        {% if record.status == 'present' %}status-present
+                                        {% elif record.status == 'absent' %}status-absent
+                                        {% else %}status-on-leave{% endif %}">
+                                        {{ record.status|upper }}
+                                    </span>
+                                </td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+
+                <div style="margin-top: 20px; padding: 20px; background: white; border-radius: 8px;">
+                    <h4 style="color: #0a3d62; margin-bottom: 15px;">Summary</h4>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px;">
+                        {% set present_count = records|selectattr('status', 'equalto', 'present')|list|length %}
+                        {% set absent_count = records|selectattr('status', 'equalto', 'absent')|list|length %}
+                        {% set leave_count = records|selectattr('status', 'equalto', 'leave')|list|length %}
+                        
+                        <div style="text-align: center; padding: 15px; background: #d4edda; border-radius: 5px;">
+                            <div style="font-size: 2rem; font-weight: bold; color: #155724;">{{ present_count }}</div>
+                            <div style="color: #155724;">Present</div>
+                        </div>
+                        <div style="text-align: center; padding: 15px; background: #f8d7da; border-radius: 5px;">
+                            <div style="font-size: 2rem; font-weight: bold; color: #721c24;">{{ absent_count }}</div>
+                            <div style="color: #721c24;">Absent</div>
+                        </div>
+                        <div style="text-align: center; padding: 15px; background: #fff3cd; border-radius: 5px;">
+                            <div style="font-size: 2rem; font-weight: bold; color: #856404;">{{ leave_count }}</div>
+                            <div style="color: #856404;">On Leave</div>
+                        </div>
+                    </div>
+                </div>
+            {% else %}
+                <div style="padding: 40px; text-align: center; background: white; border-radius: 10px;">
+                    <p style="color: #666; font-size: 1.1rem;">No attendance records found for this date.</p>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2025 UET CTMS | All Rights Reserved.</p>
+        <p>Developed by <span style="color: #00e5ff;">Nalain Muhammad & Muhammad Saad Ur Rehman</span></p>
+    </footer>
+</body>
+</html>

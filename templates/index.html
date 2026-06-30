@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UET CTMS</title>
+    <link rel="icon" type="image" href="{{ url_for('static', filename='logoctms.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/indexstyles.css') }}">
+</head>
+<body>
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="{{ url_for('static', filename='logoctms.png') }}" alt="UET Logo" class="logo_img">
+            <span style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">UET Campus Transport Management System</span>
+        </div>
+        <ul class="menu">
+            <li class="dropdown">
+                <a style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;" href="#">Features</a>
+                <div class="dropdown-content">
+                    <a href="{{ url_for('login') }}">Student Info</a>
+                    <a href="{{ url_for('login') }}">Buses Info</a>
+                    <a href="{{ url_for('login') }}">Driver Info</a>
+                    <a href="{{ url_for('login') }}">Routes Info</a>
+                    <a href="{{ url_for('login') }}">Bus Schedule Info</a>
+                    <a href="{{ url_for('login') }}">Dashboard and Analytics</a>
+                </div>
+            </li>
+            <li class="dropdown">
+                <a style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;" href="#">FAQs</a>
+                <div class="dropdown-content">
+                    <a href="{{ url_for('about') }}">About us</a>
+                    <a href="{{ url_for('contact') }}">Contact us</a>
+                    <a href="{{ url_for('faq') }}">FAQs</a>
+                </div>
+            </li>
+            <li class="dropdown">
+                <a style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;" href="{{ url_for('login') }}">Login</a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1>University of Engineering and Technology Lahore<br></h1>
+            <p>"Fueling your journey from campus to career".</p>
+            <a href="{{ url_for('register') }}" class="get-started-btn">Get Started</a>
+        </div>
+    </header>
+
+    <!-- FEATURES SECTION -->
+    <section class="features">
+        <div class="feature-card">
+            <h3 style="font-family: Arial, Helvetica, sans-serif;">CTMS (Campus Transport Management System)</h3>
+            <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">
+                Our Campus Transport Management System (CTMS) replaces outdated manual tracking with 
+                a fully digitized solution. By automating routes, schedules, and fleet monitoring, 
+                we ensure a safer, more efficient, and eco-friendly commute for everyone on campus. 
+                It is the essential first step toward a smarter, connected institution.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <h3 style="font-family: Arial, Helvetica, sans-serif;">Developers</h3>
+            <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">• Nalain Muhammad<br>• Muhammad Saad Ur Rehman</p>
+        </div>
+
+        <div class="feature-card">
+            <h3 style="font-family: Arial, Helvetica, sans-serif;">UET Lahore</h3>
+            <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">University of Engineering and Technology Lahore, Main Campus</p>
+        </div>
+
+        <div class="feature-card">
+            <h3 style="font-family: Arial, Helvetica, sans-serif;">Contact</h3>
+            <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">✉️ nalainbhatti6@gmail.com<br>📞 0336-7775569</p>
+            <br>
+            <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">✉️ 01saadirajpoot@gmail.com<br>📞 0308-7842396</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 UET CTMS | All Rights Reserved.</p>
+        <p>Developed by <span style="color: #00e5ff;">Nalain Muhammad & Muhammad Saad Ur Rehman</span></p>
+    </footer>
+</body>
+</html>

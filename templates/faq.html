@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - UET CTMS</title>
+    <link rel="icon" type="image" href="{{ url_for('static', filename='logoctms.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/faq.css') }}">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+
+        nav {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .logo img {
+            height: 45px;
+            width: 45px;
+            object-fit: contain;
+            animation: fadeDown 0.8s ease-in-out;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="{{ url_for('static', filename='logoctms.png') }}" alt="UET Logo" class="logo_img">
+            <span>UET CTMS</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="{{ url_for('index') }}">Home</a></li>
+            <li><a href="{{ url_for('about') }}">About</a></li>
+            <li><a href="{{ url_for('contact') }}">Contact</a></li>
+            <li><a href="{{ url_for('faq') }}">FAQ</a></li>
+            <li><a href="{{ url_for('login') }}">Login</a></li>
+        </ul>
+    </nav>
+
+    <div class="faq-hero">
+        <h1>Frequently Asked Questions</h1>
+        <p>Find answers to common questions about UET CTMS</p>
+    </div>
+
+    <div class="faq-content">
+        <div class="faq-category">
+            <h2>General Questions</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What is UET CTMS?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    UET CTMS (Campus Transport Management System) is a comprehensive platform designed to manage and streamline campus transportation services. It provides real-time bus tracking, schedule management, attendance tracking, and emergency reporting features for students and administrators.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Who can use this system?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    The system is available for all UET students and staff who use campus transportation services. Students can register, view schedules, track attendance, and report emergencies. Administrators can manage buses, routes, drivers, and monitor the entire transport system.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Is the system free to use?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Yes, the UET CTMS platform is completely free for all registered students and staff. However, regular transport fees apply as per university policy.
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-category">
+            <h2>Registration & Login</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>How do I register on the platform?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Click on the "Register" button on the homepage, fill in your details including name, email, roll number, and create a password. After registration, you'll need to complete your profile by selecting your preferred route.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>I forgot my password. How can I reset it?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Contact the transport office or system administrator at transport@uet.edu.pk with your roll number and registered email. They will help you reset your password.
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-category">
+            <h2>Bus Services</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>How do I view bus schedules?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    After logging in, navigate to the "Schedules" section from your dashboard. You'll see all available bus routes with departure and arrival times. Your assigned route will be highlighted for easy identification.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Can I change my assigned bus route?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Yes, you can request a route change by updating your profile information or contacting the transport office. Route changes are subject to seat availability and approval from the administration.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What are the bus timings?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Bus timings vary by route. Morning buses typically depart between 6:30 AM and 8:00 AM, and evening buses depart from campus between 4:00 PM and 5:30 PM. Check the Schedules section for exact timings for your route.
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-category">
+            <h2>Attendance & Tracking</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>How is attendance tracked?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Bus conductors or drivers mark student attendance when boarding the bus. You can view your attendance history in the "My Attendance" section of your student dashboard.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What if my attendance is marked incorrectly?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Contact the transport office immediately with the date and details. Attendance records can be corrected by administrators after verification.
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-category">
+            <h2>Emergency Services</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>How do I report an emergency?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Click on the "Emergency" button in your dashboard. Select the emergency type (Accident, Breakdown, Medical, or Safety Issue), provide your location and description, then submit. For life-threatening emergencies, always call 1122 first.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>How quickly will help arrive after reporting an emergency?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Emergency reports are immediately sent to the transport office and relevant authorities. Response time depends on the location and nature of the emergency, but help is typically dispatched within minutes.
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-category">
+            <h2>Feedback & Support</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>How can I provide feedback about the transport service?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Navigate to the "Feedback" section in your dashboard. Rate your experience (1-5 stars) and provide comments. Your feedback helps us improve our services.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Who do I contact for technical support?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    For technical issues or system support, email support@uetctms.edu.pk or visit the Contact Us page. Our support team is available during office hours: Monday-Friday 8:00 AM - 5:00 PM.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 UET CTMS | All Rights Reserved</p>
+        <p>Developed by <span style="color: #00e5ff;">Nalain Muhammad & Muhammad Saad Ur Rehman</span></p>
+    </footer>
+</body>
+</html>
